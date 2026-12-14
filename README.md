@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Quiz Management System
 
 An Android and web assessment application built with Flutter and Supabase. It provides one sign-in, administrator-approved Student and Teacher accounts, course rosters, quiz drafts, timed attempts, and server-side grading. See **Known limitations** before using it with real student records.
@@ -58,3 +59,6 @@ The hosted Supabase configuration, real email delivery, Android email links, and
 Account deletion, monitored production rate limits, background expiry, push delivery and offline answer synchronization remain open. Expired attempts are finalized when an owner reconnects. The original brief also includes a question bank, question editing/import, institutional reports and analytics, announcements, and additional dashboard metrics. Those features and large-data pagination are incomplete.
 
 If the app shows **Connect your workspace**, check both values in `supabase_config.dart` and restart it. An account-loading error may mean missing migrations, connectivity or a suspended profile. A missing quiz may mean no enrollment, no assignment or an unpublished quiz. An Android build failure may indicate incomplete SDK or Java setup. See the [setup guide](docs/DATABASE_SETUP.md) for database setup.
+=======
+# Quzex---Quiz-Management-System
+>>>>>>> a988c1c92891b1cd26c646f7c2c9bdb1d83e5aa1
